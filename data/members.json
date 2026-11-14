@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Kei Coffee Roasters",
+    "category": "Cafe and Roastery",
+    "address": "14 Oxford Street, East London, 5201",
+    "phone": "+27 43 555 0111",
+    "website": "https://www.example.com/kei-coffee-roasters",
+    "image": "kei-coffee-roasters.svg",
+    "membership": 3,
+    "description": "Small-batch coffee roasted daily, with a tasting bar and wholesale supply for local cafes."
+  },
+  {
+    "name": "Amathole Outdoor Adventures",
+    "category": "Tourism and Recreation",
+    "address": "8 Hill Road, Hogsback, 5721",
+    "phone": "+27 45 555 0122",
+    "website": "https://www.example.com/amathole-outdoor-adventures",
+    "image": "amathole-outdoor-adventures.svg",
+    "membership": 2,
+    "description": "Guided hikes, mountain biking and family camping trips in the Amathole mountains."
+  },
+  {
+    "name": "Algoa Bay Marine Services",
+    "category": "Marine and Shipping",
+    "address": "31 Harbour Road, Gqeberha, 6001",
+    "phone": "+27 41 555 0133",
+    "website": "https://www.example.com/algoa-bay-marine-services",
+    "image": "algoa-bay-marine-services.svg",
+    "membership": 3,
+    "description": "Boat repairs, port logistics and safety equipment for fishing and shipping crews."
+  },
+  {
+    "name": "Makhanda Print and Design",
+    "category": "Printing and Graphic Design",
+    "address": "22 High Street, Makhanda, 6139",
+    "phone": "+27 46 555 0144",
+    "website": "https://www.example.com/makhanda-print-and-design",
+    "image": "makhanda-print-and-design.svg",
+    "membership": 1,
+    "description": "Business cards, banners and brand design for schools, shops and community events."
+  },
+  {
+    "name": "Wild Coast Fresh Produce",
+    "category": "Farming and Food",
+    "address": "5 Market Lane, Mthatha, 5099",
+    "phone": "+27 47 555 0155",
+    "website": "https://www.example.com/wild-coast-fresh-produce",
+    "image": "wild-coast-fresh-produce.svg",
+    "membership": 2,
+    "description": "Vegetables and fruit grown by local farmers and delivered fresh to shops and restaurants."
+  },
+  {
+    "name": "Karoo Solar Solutions",
+    "category": "Renewable Energy",
+    "address": "40 Cathcart Road, Komani, 5319",
+    "phone": "+27 45 555 0166",
+    "website": "https://www.example.com/karoo-solar-solutions",
+    "image": "karoo-solar-solutions.svg",
+    "membership": 3,
+    "description": "Solar panels, batteries and backup power for homes, farms and small businesses."
+  },
+  {
+    "name": "Jeffreys Bay Surf Co",
+    "category": "Retail and Sport",
+    "address": "17 Da Gama Road, Jeffreys Bay, 6330",
+    "phone": "+27 42 555 0177",
+    "website": "https://www.example.com/jeffreys-bay-surf-co",
+    "image": "jeffreys-bay-surf-co.svg",
+    "membership": 2,
+    "description": "Surfboards, wetsuits and lessons for beginners right next to the famous point break."
+  },
+  {
+    "name": "Sunrise Legal and Accounting",
+    "category": "Professional Services",
+    "address": "3 Main Road, Gqeberha, 6001",
+    "phone": "+27 41 555 0188",
+    "website": "https://www.example.com/sunrise-legal-and-accounting",
+    "image": "sunrise-legal-and-accounting.svg",
+    "membership": 1,
+    "description": "Company registration, bookkeeping and tax support for new and growing businesses."
+  },
+  {
+    "name": "Ubuntu Community Clinic",
+    "category": "Health and Community",
+    "address": "9 Sutherland Street, Mthatha, 5099",
+    "phone": "+27 47 555 0199",
+    "website": "https://www.example.com/ubuntu-community-clinic",
+    "image": "ubuntu-community-clinic.svg",
+    "membership": 1,
+    "description": "A non-profit clinic offering check-ups, health talks and vaccinations for local families."
+  }
+]

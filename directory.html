@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Directory | Eastern Cape Business Chamber</title>
+  <meta name="description" content="Browse the member directory of the Eastern Cape Business Chamber and find local businesses, their contact details and membership levels.">
+  <meta name="author" content="Olwethu Mpushe">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Facebook (Open Graph) meta data -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eastern Cape Business Chamber">
+  <meta property="og:title" content="Member Directory | Eastern Cape Business Chamber">
+  <meta property="og:description" content="Browse the member directory of the Eastern Cape Business Chamber and find local businesses, their contact details and membership levels.">
+  <meta property="og:image" content="https://olwethumpushe100.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eastern Cape Business Chamber logo of a rising sun over waves with the words Member Directory">
+  <meta property="og:url" content="https://olwethumpushe100.github.io/wdd231/chamber/directory.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Reset first, then small screens, then larger screens -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/directory.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Chamber logo: a rising sun over waves" width="44" height="44">
+        <span class="brand-name">Eastern Cape Business Chamber</span>
+      </a>
+      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">&#9776;</button>
+    </div>
+    <nav aria-label="Main">
+      <ul id="primary-nav" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="directory.html" aria-current="page">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Member Directory</h1>
+    <p class="intro">
+      Meet the businesses and organizations that make up our chamber. Choose
+      the grid to browse member cards, or the list for a quick look at contact
+      details.
+    </p>
+
+    <div class="view-controls">
+      <p id="member-count" class="member-count" aria-live="polite">Loading members...</p>
+      <div class="view-toggle" role="group" aria-label="Choose how to view the members">
+        <button type="button" id="grid-button" aria-pressed="true">Grid</button>
+        <button type="button" id="list-button" aria-pressed="false">List</button>
+      </div>
+    </div>
+
+    <!-- Member cards are created here by scripts/directory.js -->
+    <ul id="members" class="members grid" aria-label="Chamber members"></ul>
+
+    <noscript>
+      <p class="notice">JavaScript is needed to load the member directory. Please turn it on and reload the page.</p>
+    </noscript>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <h2>Contact the Chamber</h2>
+        <address>
+          12 Main Road, Gqeberha, 6001<br>
+          <a href="tel:+27415550100">+27 41 555 0100</a><br>
+          <a href="mailto:hello@ecbusinesschamber.example">hello@ecbusinesschamber.example</a>
+        </address>
+      </div>
+      <div class="footer-dev">
+        <p>&copy; <span id="currentyear"></span> Olwethu Mpushe</p>
+        <p>WDD 231 student project | Eastern Cape, South Africa</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
