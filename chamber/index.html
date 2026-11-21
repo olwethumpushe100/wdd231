@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Eastern Cape Business Chamber</title>
+  <meta name="description" content="Welcome to the Eastern Cape Business Chamber. See local events, the weather, member spotlights and how to join our growing business community.">
+  <meta name="author" content="Olwethu Mpushe">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Facebook (Open Graph) meta data -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eastern Cape Business Chamber">
+  <meta property="og:title" content="Home | Eastern Cape Business Chamber">
+  <meta property="og:description" content="Welcome to the Eastern Cape Business Chamber. See local events, the weather, member spotlights and how to join our growing business community.">
+  <meta property="og:image" content="https://olwethumpushe100.github.io/wdd231/chamber/images/og-image-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eastern Cape Business Chamber logo of a rising sun over waves with the word Welcome">
+  <meta property="og:url" content="https://olwethumpushe100.github.io/wdd231/chamber/index.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Reset first, then small screens, then larger screens -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/weather.js" defer></script>
+  <script src="scripts/spotlight.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Chamber logo: a rising sun over waves" width="44" height="44">
+        <span class="brand-name">Eastern Cape Business Chamber</span>
+      </a>
+      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">&#9776;</button>
+    </div>
+    <nav aria-label="Main">
+      <ul id="primary-nav" class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero image with the call to action on top of it -->
+    <section class="hero" aria-label="Welcome">
+      <picture>
+        <source media="(min-width: 700px)" srcset="images/hero-wide.webp" width="1600" height="640">
+        <img src="images/hero-narrow.webp" alt="Illustration of the sun rising over green hills and a calm sea on the Eastern Cape coast" width="800" height="960" fetchpriority="high">
+      </picture>
+      <div class="hero-content">
+        <h1>Welcome to the Eastern Cape Business Chamber</h1>
+        <p class="hero-text">Local businesses growing together. Meet our members, find out what is happening this month and see how the chamber can help your business.</p>
+        <a class="cta-button" href="join.html">Join the Chamber</a>
+      </div>
+    </section>
+
+    <div class="home-grid">
+
+      <section class="panel events" aria-labelledby="events-heading">
+        <h2 id="events-heading">Current Events</h2>
+        <ul class="event-list">
+          <li class="event-item">
+            <time class="event-date" datetime="2026-12-03">Thursday, 3 December 2026</time>
+            <h3>Networking Breakfast</h3>
+            <p>Meet other members over coffee and hear a short talk on growing local trade. 07:30 at the chamber offices in Gqeberha.</p>
+          </li>
+          <li class="event-item">
+            <time class="event-date" datetime="2026-12-09">Wednesday, 9 December 2026</time>
+            <h3>Digital Marketing Workshop</h3>
+            <p>A hands-on session for small businesses on social media, online listings and customer reviews. 14:00 in Makhanda.</p>
+          </li>
+          <li class="event-item">
+            <time class="event-date" datetime="2026-12-19">Saturday, 19 December 2026</time>
+            <h3>Summer Shop Local Market</h3>
+            <p>Members show their products and services in Jeffreys Bay. Bring your family and support local business. 09:00 to 15:00.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel weather" aria-labelledby="weather-heading">
+        <h2 id="weather-heading">Weather in Gqeberha</h2>
+        <p id="weather-status" class="weather-status" aria-live="polite">Loading the weather...</p>
+        <div id="weather-details" hidden>
+          <div id="weather-now" class="weather-now"></div>
+          <h3 class="forecast-title">Three Day Forecast</h3>
+          <ul id="weather-forecast" class="forecast-list"></ul>
+        </div>
+      </section>
+
+      <section class="spotlights" aria-labelledby="spotlight-heading">
+        <h2 id="spotlight-heading">Member Spotlights</h2>
+        <p class="spotlight-intro">Meet some of our Gold and Silver members. Different businesses are featured every time you visit.</p>
+        <p id="spotlight-status" class="spotlight-status" aria-live="polite"></p>
+        <ul id="spotlight-list" class="spotlight-list" aria-label="Featured members"></ul>
+      </section>
+
+    </div>
+
+    <noscript>
+      <p class="notice">JavaScript is needed to load the weather and member spotlights. Please turn it on and reload the page.</p>
+    </noscript>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <h2>Contact the Chamber</h2>
+        <address>
+          12 Main Road, Gqeberha, 6001<br>
+          <a href="tel:+27415550100">+27 41 555 0100</a><br>
+          <a href="mailto:hello@ecbusinesschamber.example">hello@ecbusinesschamber.example</a>
+        </address>
+      </div>
+      <div class="footer-dev">
+        <p>&copy; <span id="currentyear"></span> Olwethu Mpushe</p>
+        <p>WDD 231 student project | Eastern Cape, South Africa</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

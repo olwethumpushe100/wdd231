@@ -1,0 +1,159 @@
+/* ============================================
+   Eastern Cape Business Chamber: larger.css
+   Loaded after small.css. Everything here only
+   applies on wider screens.
+   ============================================ */
+
+/* ---------- Tablet and up: 700px ---------- */
+@media (min-width: 700px) {
+
+  /* Header: logo and name on the left, horizontal nav on the right */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+  }
+
+  .header-bar {
+    padding: 0.75rem 0;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  .nav-list,
+  .nav-list.open {
+    display: flex;
+    flex-direction: row;
+    gap: 0.25rem;
+    padding: 0;
+  }
+
+  .nav-list a {
+    min-height: 72px;
+    padding: 0 1rem;
+    border-top: 0;
+  }
+
+  /* Main */
+  main {
+    padding: 3rem 2rem 4rem;
+  }
+
+  /* Member cards: two columns */
+  .members.grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  /* Home page: the call to action sits in a box at the bottom left of the hero */
+  .hero-content {
+    right: auto;
+    bottom: 2rem;
+    left: 2rem;
+    max-width: 30rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+  }
+
+  .hero-text {
+    display: block;
+    margin-bottom: 1.25rem;
+  }
+
+  /* Home page: events and weather side by side, spotlights across the full width */
+  .home-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .spotlights {
+    grid-column: 1 / -1;
+  }
+
+  /* Spotlight cards are wide rows on tablets: logo on the left, details on the right */
+  .spotlight-list .member-card {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    column-gap: 1.25rem;
+    row-gap: 0.25rem;
+    align-items: start;
+  }
+
+  .spotlight-list .member-logo {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+  }
+
+  .spotlight-list .member-card > :not(.member-logo) {
+    grid-column: 2;
+  }
+
+  .spotlight-list .member-badge {
+    justify-self: start;
+  }
+
+  /* Footer: contact on the left, development info on the right */
+  footer {
+    padding: 2.5rem 2rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .footer-dev {
+    text-align: right;
+  }
+}
+
+/* ---------- Desktop: 1000px ---------- */
+@media (min-width: 1000px) {
+
+  /* Member cards: three columns */
+  .members.grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Spotlights: three cards across, each with the logo on top */
+  .spotlight-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .spotlight-list .member-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* List view becomes one line per member with columns */
+  .members.list .member-card {
+    display: grid;
+    grid-template-columns: 1.3fr 1.5fr 9rem 1.6fr 8rem;
+    align-items: center;
+    column-gap: 1.25rem;
+    padding: 0.85rem 1.25rem;
+  }
+
+  .members.list .member-heading {
+    order: 1;
+  }
+
+  .members.list .member-address {
+    order: 2;
+  }
+
+  .members.list .member-phone {
+    order: 3;
+  }
+
+  .members.list .member-website {
+    order: 4;
+  }
+
+  .members.list .member-badge {
+    order: 5;
+    align-self: center;
+  }
+}
