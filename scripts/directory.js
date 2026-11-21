@@ -88,8 +88,7 @@ async function getMembers() {
     }
     const members = await response.json();
     displayMembers(members);
-  } catch (error) {
-    console.error(error);
+  } catch {
     memberCount.textContent = "Sorry, the member directory could not be loaded. Please try again later.";
   }
 }

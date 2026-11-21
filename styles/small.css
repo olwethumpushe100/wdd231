@@ -62,7 +62,8 @@ img {
 }
 
 h1,
-h2 {
+h2,
+h3 {
   margin: 0 0 0.5rem;
   font-family: var(--font-display);
   font-weight: 600;
@@ -385,6 +386,205 @@ main h1 {
 
 .members.list .member-name {
   font-size: 1.15rem;
+}
+
+/* ============================================
+   Home page: hero, events, weather, spotlights
+   ============================================ */
+.hero {
+  position: relative;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  background-color: var(--primary-dark);
+  border-radius: 12px;
+}
+
+.hero picture {
+  display: block;
+}
+
+.hero-content {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1.25rem;
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+}
+
+main .hero-content h1 {
+  margin-bottom: 0.75rem;
+  color: #FFFFFF;
+  font-size: clamp(1.35rem, 1rem + 2vw, 2.4rem);
+}
+
+.hero-text {
+  display: none;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 1.5rem;
+  background-color: var(--secondary);
+  color: var(--ink);
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cta-button:hover {
+  background-color: #F3B45A;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.panel {
+  padding: 1.25rem;
+  background-color: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.panel h2,
+.spotlights h2 {
+  color: var(--primary);
+  font-size: 1.5rem;
+}
+
+.event-list,
+.forecast-list,
+.spotlight-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.event-item {
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.event-item:first-child {
+  padding-top: 0.25rem;
+  border-top: 0;
+}
+
+.event-item:last-child {
+  padding-bottom: 0;
+}
+
+.event-date {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.event-item h3 {
+  color: var(--primary);
+  font-size: 1.15rem;
+}
+
+.event-item p {
+  margin: 0;
+}
+
+/* ---------- Weather ---------- */
+.weather-status {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.weather-status:empty {
+  display: none;
+}
+
+.weather-now {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.weather-icon {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  background-color: var(--primary);
+  border-radius: 16px;
+}
+
+.weather-now p {
+  margin: 0;
+}
+
+.weather-temp {
+  color: var(--primary);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.weather-desc {
+  font-weight: 600;
+}
+
+.weather-extra {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.forecast-title {
+  color: var(--primary);
+  font-size: 1.15rem;
+}
+
+.forecast-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.15rem 1rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.forecast-day {
+  font-weight: 600;
+}
+
+.forecast-desc {
+  flex-basis: 100%;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+/* ---------- Spotlights ---------- */
+.spotlight-intro {
+  max-width: 60ch;
+  color: var(--ink-soft);
+}
+
+.spotlight-status {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.spotlight-status:empty {
+  display: none;
+}
+
+.spotlight-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
 }
 
 /* ============================================
