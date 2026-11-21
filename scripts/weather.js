@@ -1,6 +1,6 @@
 // OpenWeatherMap settings for the chamber location: Gqeberha, Eastern Cape.
 // Paste your own free API key from openweathermap.org between the quotes.
-const apiKey = "YOUR_API_KEY_HERE";
+const apiKey = "7e7a362cc42b08af54e735868035ef73";
 const latitude = -33.9608;
 const longitude = 25.6022;
 
