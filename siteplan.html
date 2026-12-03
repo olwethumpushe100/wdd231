@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Site plan for Eastern Cape Explorer, a travel guide to attractions across the Eastern Cape, with its purpose, scenarios, colors, fonts and wireframes.">
+  <meta name="author" content="Olwethu Mpushe">
+  <title>Eastern Cape Explorer Site Plan | WDD 231 Project</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/siteplan.css">
+  <script src="scripts/date.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Eastern Cape Explorer: Site Plan</h1>
+    <p>WDD 231 individual website project by Olwethu Mpushe</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Site Name</h2>
+      <p class="site-name">Eastern Cape Explorer</p>
+      <p>
+        <strong>Reason:</strong> The name says exactly what the site covers, which is places to see and
+        do across the Eastern Cape province of South Africa. The word "Explorer" invites visitors to
+        browse, filter and plan their own trips.
+      </p>
+      <p class="note">
+        <strong>Optional domain idea (availability not checked):</strong> easterncapeexplorer.co.za
+      </p>
+    </section>
+
+    <section>
+      <h2>Site Purpose</h2>
+      <p>
+        Eastern Cape Explorer is a travel guide that helps visitors and local residents find things to
+        see and do across the province. The site will provide:
+      </p>
+      <ul>
+        <li>A browsable guide to at least fifteen attractions, including beaches, hikes, wildlife, culture and food, loaded from a JSON data file.</li>
+        <li>Details for each attraction: name, town, category, cost level, best season and a short description.</li>
+        <li>Filters that let visitors narrow the guide by category and region.</li>
+        <li>A details dialog for each attraction, with a photo and a longer description.</li>
+        <li>A saved places list that remembers a visitor's favorites on their own device.</li>
+        <li>A trip planning form, with the submitted details shown on a results page.</li>
+      </ul>
+      <h3>Planned pages</h3>
+      <ul>
+        <li>Home (index.html): a welcome message and featured attractions.</li>
+        <li>Attractions (attractions.html): the full guide with filters and the details dialog.</li>
+        <li>Plan a Trip (plan.html): the trip planning form and the saved places list.</li>
+        <li>Results page (thanks.html): shows the submitted form data, in addition to the three main pages.</li>
+        <li>Attributions page (attributions.html): credits for images and text, linked from the home page footer.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Scenarios</h2>
+      <p>These are questions that a typical visitor to the site might ask:</p>
+      <ol>
+        <li>A weekend visitor asks: "What are the best free things to do near East London?"</li>
+        <li>A parent asks: "Which attractions are suitable for children and have a low entry cost?"</li>
+        <li>A hiker asks: "Where can I find hiking trails in the Eastern Cape, and what is the best season to go?"</li>
+        <li>A returning visitor asks: "How can I keep a shortlist of places so that I can plan my route later?"</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Color Scheme</h2>
+      <p>
+        Every color below is used on this document, and each text and background pairing was checked
+        to meet the WCAG AA contrast level of 4.5:1 or better.
+      </p>
+      <ul class="palette">
+        <li>
+          <span class="swatch swatch-primary"></span>
+          <span class="color-name">Ocean Teal: #0B4F5C</span>
+          Primary color. Used for the header and footer backgrounds, the main headings and the section borders.
+        </li>
+        <li>
+          <span class="swatch swatch-accent"></span>
+          <span class="color-name">Red Soil: #A63D2F</span>
+          Accent color. Used for the colored edge of each section and the site name here, and for links and call to action buttons on the site pages.
+        </li>
+        <li>
+          <span class="swatch swatch-bg"></span>
+          <span class="color-name">Sea Mist: #F3F7F6</span>
+          Page background and the background of the small information boxes.
+        </li>
+        <li>
+          <span class="swatch swatch-surface"></span>
+          <span class="color-name">White: #FFFFFF</span>
+          Section backgrounds, and text on top of the teal header and footer.
+        </li>
+        <li>
+          <span class="swatch swatch-ink"></span>
+          <span class="color-name">Deep Ink: #14232B</span>
+          Body text, image borders and the lines in the wireframes.
+        </li>
+        <li>
+          <span class="swatch swatch-sand"></span>
+          <span class="color-name">Dune Sand: #F2E6CC</span>
+          Highlight background for notes and callouts.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Typography</h2>
+      <p>
+        Two Google Fonts are used, and both are applied throughout this document.
+      </p>
+      <ul class="fonts">
+        <li>
+          <p class="sample-heading">Bitter Bold</p>
+          <p>Used for the site name, page titles and all headings, as in the headings of this document.</p>
+        </li>
+        <li>
+          <p class="sample-body">Nunito Sans</p>
+          <p>Used for body text, navigation links, buttons, captions and form labels, as in all the paragraphs of this document.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Wireframe</h2>
+      <p>
+        These black and white sketches show the planned home page layout for a small screen and for a
+        wider screen. The small screen uses a hamburger menu and a single column, and the wider screen
+        shows the links in the header and places the attractions side by side.
+      </p>
+      <div class="wireframes">
+        <figure>
+          <img src="images/wireframe-mobile.svg" alt="Wireframe of the home page on a small screen: a header with a logo and hamburger icon, a hero image with a headline and button, three stacked attraction cards, a call to action and a footer." width="320" height="640" loading="lazy">
+          <figcaption>Small screen (mobile)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/wireframe-desktop.svg" alt="Wireframe of the home page on a wide screen: a header with a logo and three navigation links, a hero with a headline and button beside an image, three attraction cards in a row, a call to action and a footer." width="800" height="560" loading="lazy">
+          <figcaption>Wider screen (desktop)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Olwethu Mpushe | WDD 231</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+  </footer>
+</body>
+</html>
