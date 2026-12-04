@@ -94,6 +94,17 @@
     justify-self: start;
   }
 
+  /* Join page: first and last name side by side, level cards in two columns */
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+  }
+
+  .level-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
   /* Footer: contact on the left, development info on the right */
   footer {
     padding: 2.5rem 2rem;
@@ -125,6 +136,16 @@
   .spotlight-list .member-card {
     display: flex;
     flex-direction: column;
+  }
+
+  /* Join page: the level cards sit to the right of the form */
+  .join-layout {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: start;
+  }
+
+  .level-list {
+    grid-template-columns: 1fr;
   }
 
   /* List view becomes one line per member with columns */

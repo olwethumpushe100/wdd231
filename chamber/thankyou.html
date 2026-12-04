@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Eastern Cape Business Chamber</title>
+  <meta name="description" content="Thank you for applying to join the Eastern Cape Business Chamber. Your application details are shown on this page.">
+  <meta name="author" content="Olwethu Mpushe">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Facebook (Open Graph) meta data -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eastern Cape Business Chamber">
+  <meta property="og:title" content="Thank You | Eastern Cape Business Chamber">
+  <meta property="og:description" content="Thank you for applying to join the Eastern Cape Business Chamber. Your application details are shown on this page.">
+  <meta property="og:image" content="https://olwethumpushe100.github.io/wdd231/chamber/images/og-image-join.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eastern Cape Business Chamber logo of a rising sun over waves with the words Join the chamber">
+  <meta property="og:url" content="https://olwethumpushe100.github.io/wdd231/chamber/thankyou.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Reset first, then small screens, then larger screens -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/thankyou.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Eastern Cape Business Chamber</span>
+      </a>
+      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">&#9776;</button>
+    </div>
+    <nav aria-label="Main">
+      <ul id="primary-nav" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Thank You for Applying</h1>
+    <p class="intro">
+      We are grateful that you want to join the Eastern Cape Business Chamber.
+      A member of our team will contact you within three working days to
+      confirm your membership.
+    </p>
+
+    <section class="panel submission-panel" aria-labelledby="details-title">
+      <h2 id="details-title">Your Application Details</h2>
+
+      <p id="submission-status" class="submission-status"></p>
+
+      <dl id="submission" class="submission" hidden>
+        <div>
+          <dt>First name</dt>
+          <dd id="out-first"></dd>
+        </div>
+        <div>
+          <dt>Last name</dt>
+          <dd id="out-last"></dd>
+        </div>
+        <div>
+          <dt>Email address</dt>
+          <dd id="out-email"></dd>
+        </div>
+        <div>
+          <dt>Mobile phone</dt>
+          <dd id="out-phone"></dd>
+        </div>
+        <div>
+          <dt>Business or organization</dt>
+          <dd id="out-organization"></dd>
+        </div>
+        <div>
+          <dt>Application date</dt>
+          <dd id="out-timestamp"></dd>
+        </div>
+      </dl>
+
+      <a class="cta-button" href="index.html">Back to Home</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <h2>Contact the Chamber</h2>
+        <address>
+          12 Main Road, Gqeberha, 6001<br>
+          <a href="tel:+27415550100">+27 41 555 0100</a><br>
+          <a href="mailto:hello@ecbusinesschamber.example">hello@ecbusinesschamber.example</a>
+        </address>
+      </div>
+      <div class="footer-dev">
+        <p>&copy; <span id="currentyear"></span> Olwethu Mpushe</p>
+        <p>WDD 231 student project | Eastern Cape, South Africa</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

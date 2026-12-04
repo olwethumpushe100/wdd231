@@ -29,6 +29,8 @@
   --level-1: #5B8DB0;
   --level-2: #9AA5B1;
   --level-3: #E9A23B;
+  --level-bronze: #B0773A;
+  --error: #A32020;
 
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
@@ -294,6 +296,10 @@ main h1 {
   --level-color: var(--level-3);
 }
 
+.member-card.level-bronze {
+  --level-color: var(--level-bronze);
+}
+
 .member-logo {
   width: 96px;
   height: 96px;
@@ -430,9 +436,12 @@ main .hero-content h1 {
   padding: 0 1.5rem;
   background-color: var(--secondary);
   color: var(--ink);
+  border: 0;
   border-radius: 8px;
+  font: inherit;
   font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
 }
 
 .cta-button:hover {
@@ -588,6 +597,184 @@ main .hero-content h1 {
 }
 
 /* ============================================
+   Join page: application form, level cards, modals
+   ============================================ */
+.join-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.levels h2 {
+  color: var(--primary);
+  font-size: 1.5rem;
+}
+
+.form-note,
+.field-hint {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.form-field {
+  display: block;
+  margin-bottom: 1.1rem;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.required-mark {
+  color: var(--error);
+}
+
+.form-field input:not([type="hidden"]),
+.form-field select,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.75rem;
+  background-color: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--ink-soft);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-field textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.form-field :user-invalid {
+  border-color: var(--error);
+}
+
+.field-hint {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.level-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The four cards fade and slide in one after another when the page loads */
+.level-card {
+  animation: card-in 0.8s ease-out both;
+}
+
+.level-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.level-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.level-card:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.member-card .level-link {
+  padding: 0.6rem 0;
+  font-weight: 600;
+}
+
+.membership-modal {
+  width: min(34rem, 92vw);
+  padding: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  border: 0;
+  border-top: 8px solid var(--secondary);
+  border-radius: 12px;
+}
+
+.membership-modal::backdrop {
+  background-color: #082B43;
+  opacity: 0.8;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-body h2 {
+  color: var(--primary);
+}
+
+.benefit-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.modal-close {
+  min-height: 48px;
+  padding: 0 1.5rem;
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  background-color: var(--nav-hover);
+}
+
+/* ============================================
+   Thank you page
+   ============================================ */
+.submission {
+  margin: 0 0 1.5rem;
+}
+
+.submission div {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.submission div:first-child {
+  border-top: 0;
+}
+
+.submission dt {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.submission dd {
+  margin: 0;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+/* ============================================
    Footer
    ============================================ */
 footer {
@@ -630,5 +817,9 @@ footer p {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .level-card {
+    animation: none;
   }
 }
