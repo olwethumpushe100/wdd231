@@ -178,3 +178,66 @@
     align-self: center;
   }
 }
+
+/* ---------- Discover page: named grid areas, medium screens (641px to 1024px) ---------- */
+@media (min-width: 641px) {
+
+  .discover-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "card1 card1"
+      "card2 card3"
+      "card4 card5"
+      "card6 card7"
+      "card8 card8";
+  }
+
+  /* Photo hover effect: larger screens only */
+  .discover-card img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .discover-card img:hover {
+    transform: scale(1.08);
+    filter: saturate(1.4) brightness(1.05);
+  }
+}
+
+/* Wide cards put the photo beside the text: cards 1 and 8 on medium screens */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid > :is(:nth-child(1), :nth-child(8)) {
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "photo title"
+      "photo address"
+      "photo text"
+      "photo action";
+    column-gap: 1.5rem;
+  }
+}
+
+/* ---------- Discover page: named grid areas, large screens (1025px and up) ---------- */
+@media (min-width: 1025px) {
+
+  .discover-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      "card1 card1 card1"
+      "card2 card3 card4"
+      "card5 card6 card7"
+      ".     card8 .";
+  }
+
+  /* Only card 1 is wide, as a feature card across the top */
+  .discover-grid > :nth-child(1) {
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "photo title"
+      "photo address"
+      "photo text"
+      "photo action";
+    column-gap: 1.5rem;
+  }
+}
