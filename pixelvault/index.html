@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PixelVault Archive | Indie and Retro Game Preservation Club</title>
+  <meta name="description" content="PixelVault Archive is a community club that documents, reviews, and preserves indie and retro video games. Browse featured games and request a review.">
+  <meta name="author" content="PixelVault Archive Team">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PixelVault Archive | Indie and Retro Game Preservation Club">
+  <meta property="og:description" content="Browse featured indie and retro games, learn why preservation matters, and request a game review from the PixelVault community club.">
+  <meta property="og:image" content="images/og-image.svg">
+  <meta property="og:url" content="index.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Pixel<span>Vault</span> Archive</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Indie and retro game preservation</p>
+          <h1 id="hero-heading">Keep great games playable for the next generation</h1>
+          <p class="lead">PixelVault Archive is an independent community club that documents, reviews, and preserves indie and retro video games, so their design, history, and player stories are never lost.</p>
+          <div class="button-row">
+            <a class="button" href="games.html">Browse the catalog</a>
+            <a class="button button-outline" href="request.html">Request a game review</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero.svg" alt="Pixel-art illustration of a retro television showing a platformer scene, a game console with a cartridge, and a gamepad" width="480" height="360">
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="The archive at a glance">
+      <div class="container">
+        <dl class="stats">
+          <div class="stat"><dt>Games archived</dt><dd id="stat-games">15</dd></div>
+          <div class="stat"><dt>Genres covered</dt><dd id="stat-genres">10</dd></div>
+          <div class="stat"><dt>Years spanned</dt><dd id="stat-years">1994–2020</dd></div>
+          <div class="stat"><dt>Average rating</dt><dd id="stat-rating">9.1</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="featured-heading">Featured from the vault</h2>
+          <a class="text-link" href="games.html">See all 15 games in the catalog</a>
+        </div>
+        <ul id="featured-grid" class="card-grid">
+          <li class="empty-state">Loading featured games…</li>
+        </ul>
+        <noscript><p>Featured games need JavaScript. You can still <a href="games.html">visit the game catalog</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="preservation-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="preservation-heading">Why game preservation matters</h2>
+        </div>
+        <div class="highlight-grid">
+          <article class="highlight">
+            <p class="highlight-number" aria-hidden="true">01</p>
+            <h3>Fragile hardware</h3>
+            <p>Cartridge save batteries run down, disc drives wear out, and old capacitors fail. Documenting how original hardware works keeps repair knowledge alive.</p>
+          </article>
+          <article class="highlight">
+            <p class="highlight-number" aria-hidden="true">02</p>
+            <h3>Vanishing storefronts</h3>
+            <p>When a digital store closes, games bought there can become impossible to download again. Nintendo shut down the 3DS and Wii U eShops in March 2023, and many download-only games lost their official home.</p>
+          </article>
+          <article class="highlight">
+            <p class="highlight-number" aria-hidden="true">03</p>
+            <h3>Lost context</h3>
+            <p>Design notes, patch histories, and fan guides disappear along with old forums and websites. We record how games were played and discussed, not only what they contain.</p>
+          </article>
+          <article class="highlight">
+            <p class="highlight-number" aria-hidden="true">04</p>
+            <h3>Shared stewardship</h3>
+            <p>A 2023 study by the Video Game History Foundation found that about 87 percent of classic games released in the United States before 2010 are not currently available to buy. Community clubs help fill that gap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2 id="cta-heading">Have a game we should review?</h2>
+            <p>Tell us which indie or retro title deserves a place in the vault. Every request is read by a club member, and the most requested games receive a full write-up.</p>
+          </div>
+          <a class="button" href="request.html">Request a game review</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">PixelVault Archive</p>
+        <p>An independent club dedicated to preserving the history, design, and community of indie and retro video games.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">Club nights</h2>
+        <p>Members meet online on the first Saturday of every month for shared play sessions and preservation talks.</p>
+      </div>
+    </div>
+    <p class="container copyright">&copy; <span data-year>2026</span> PixelVault Archive. Game titles and trademarks belong to their respective owners.</p>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Catalog | PixelVault Archive</title>
+  <meta name="description" content="Explore 15 indie and classic games, filter by genre, save favorites to your wishlist, and read gameplay notes, platforms, and trivia for each title.">
+  <meta name="author" content="PixelVault Archive Team">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Game Catalog | PixelVault Archive">
+  <meta property="og:description" content="Filter 15 indie and classic games by genre, build a wishlist, and open detailed gameplay notes and trivia.">
+  <meta property="og:image" content="images/og-image.svg">
+  <meta property="og:url" content="games.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Pixel<span>Vault</span> Archive</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html" aria-current="page">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container page-head-grid">
+        <div>
+          <p class="eyebrow">The vault</p>
+          <h1>Game catalog</h1>
+          <p class="lead">Fifteen indie and classic games that shaped how we play. Filter by genre, save favorites to your wishlist, and open any game for gameplay notes, platform details, and trivia.</p>
+        </div>
+        <aside class="panel" aria-labelledby="wishlist-heading">
+          <h2 id="wishlist-heading">Your wishlist</h2>
+          <p id="wishlist-summary" role="status">Loading your saved games…</p>
+          <button type="button" id="clear-wishlist" class="button button-outline button-small" disabled>Clear wishlist</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading" class="visually-hidden">Game list</h2>
+        <form id="filter-form" class="toolbar" aria-label="Filter games">
+          <div class="field">
+            <label for="genre-filter">Filter by genre</label>
+            <select id="genre-filter" name="genre">
+              <option value="all">All genres</option>
+            </select>
+          </div>
+          <label class="check" for="wishlist-only">
+            <input type="checkbox" id="wishlist-only" name="wishlist-only">
+            Show wishlist only
+          </label>
+          <p id="result-count" class="result-count" role="status" tabindex="-1">Loading games…</p>
+        </form>
+        <ul id="game-grid" class="card-grid">
+          <li class="empty-state">Loading games…</li>
+        </ul>
+        <noscript><p>The catalog needs JavaScript to load the game list. Please enable it and refresh the page.</p></noscript>
+      </div>
+    </section>
+
+    <dialog id="game-dialog" class="dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title">Game details</h2>
+        <button type="button" id="dialog-close" class="button button-outline button-small">Close<span class="visually-hidden"> game details</span></button>
+      </div>
+      <div id="dialog-content" class="dialog-content"></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">PixelVault Archive</p>
+        <p>An independent club dedicated to preserving the history, design, and community of indie and retro video games.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">Club nights</h2>
+        <p>Members meet online on the first Saturday of every month for shared play sessions and preservation talks.</p>
+      </div>
+    </div>
+    <p class="container copyright">&copy; <span data-year>2026</span> PixelVault Archive. Game titles and trademarks belong to their respective owners.</p>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/catalog.js"></script>
+</body>
+</html>

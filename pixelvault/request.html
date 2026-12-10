@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Review and Join the Club | PixelVault Archive</title>
+  <meta name="description" content="Suggest an indie or retro game for a PixelVault review and join the community club. Share your favorite genre, platform, and notes in a short form.">
+  <meta name="author" content="PixelVault Archive Team">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Request a Review and Join the Club | PixelVault Archive">
+  <meta property="og:description" content="Suggest a game for review and sign up for the PixelVault community club with a short, accessible form.">
+  <meta property="og:image" content="images/og-image.svg">
+  <meta property="og:url" content="request.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Pixel<span>Vault</span> Archive</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html" aria-current="page">Request a Review</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Community club</p>
+        <h1>Request a review and join the club</h1>
+        <p class="lead">Help us decide which games enter the vault next. Suggest a title, tell us how you play, and become part of a friendly community that cares about gaming history.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Club overview and request form">
+      <div class="container two-col">
+        <div>
+          <h2>About the PixelVault Club</h2>
+          <p>PixelVault is a volunteer club of players, students, and hobbyists who believe that great games deserve to be understood, discussed, and remembered. We write reviews, record gameplay notes, and gather the trivia that rarely makes it into manuals.</p>
+          <h3>What members get</h3>
+          <ul>
+            <li>A voice in which games are reviewed next</li>
+            <li>Invitations to monthly online play sessions</li>
+            <li>Early access to new catalog entries and preservation notes</li>
+            <li>A friendly space to talk about retro and indie design</li>
+          </ul>
+          <h3>How review requests work</h3>
+          <ol class="steps">
+            <li>You send us a game title and the platform you play it on.</li>
+            <li>A club member reads your request and checks whether the game is already in the vault.</li>
+            <li>Popular requests are scheduled for a full review and added to the catalog.</li>
+          </ol>
+        </div>
+
+        <div class="panel">
+          <h2>Review request and club signup</h2>
+          <p>Fields marked required must be completed. Notes are optional.</p>
+          <form id="request-form" action="thanks.html" method="get" novalidate>
+            <p id="form-status" class="form-status" role="alert" hidden></p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name <span class="hint">(required)</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-error">
+                <p id="name-error" class="field-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email address <span class="hint">(required)</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required maxlength="120" aria-describedby="email-error">
+                <p id="email-error" class="field-error"></p>
+              </div>
+              <div class="field">
+                <label for="genre">Favorite genre <span class="hint">(required)</span></label>
+                <select id="genre" name="genre" required aria-describedby="genre-error">
+                  <option value="">Choose a genre</option>
+                  <option value="Platformer">Platformer</option>
+                  <option value="Metroidvania">Metroidvania</option>
+                  <option value="Roguelike">Roguelike</option>
+                  <option value="RPG">RPG</option>
+                  <option value="Simulation">Simulation</option>
+                  <option value="Puzzle">Puzzle</option>
+                  <option value="Exploration">Exploration</option>
+                  <option value="Adventure">Adventure</option>
+                  <option value="Sandbox">Sandbox</option>
+                  <option value="Something else">Something else</option>
+                </select>
+                <p id="genre-error" class="field-error"></p>
+              </div>
+              <div class="field">
+                <label for="title">Game title suggestion <span class="hint">(required)</span></label>
+                <input type="text" id="title" name="title" required maxlength="100" aria-describedby="title-error">
+                <p id="title-error" class="field-error"></p>
+              </div>
+              <fieldset class="fieldset span-2" aria-describedby="platform-error">
+                <legend>Platform you play it on <span class="hint">(required)</span></legend>
+                <div class="radio-grid">
+                  <label class="check" for="platform-pc"><input type="radio" id="platform-pc" name="platform" value="PC" required> PC</label>
+                  <label class="check" for="platform-nintendo"><input type="radio" id="platform-nintendo" name="platform" value="Nintendo" required> Nintendo</label>
+                  <label class="check" for="platform-playstation"><input type="radio" id="platform-playstation" name="platform" value="PlayStation" required> PlayStation</label>
+                  <label class="check" for="platform-xbox"><input type="radio" id="platform-xbox" name="platform" value="Xbox" required> Xbox</label>
+                  <label class="check" for="platform-mobile"><input type="radio" id="platform-mobile" name="platform" value="Mobile" required> Mobile</label>
+                  <label class="check" for="platform-retro"><input type="radio" id="platform-retro" name="platform" value="Retro or arcade hardware" required> Retro or arcade hardware</label>
+                </div>
+                <p id="platform-error" class="field-error"></p>
+              </fieldset>
+              <div class="field span-2">
+                <label for="notes">Notes <span class="hint">(optional)</span></label>
+                <textarea id="notes" name="notes" rows="5" maxlength="500" aria-describedby="notes-count notes-error"></textarea>
+                <p id="notes-count" class="hint"></p>
+                <p id="notes-error" class="field-error"></p>
+              </div>
+              <label class="check span-2" for="updates">
+                <input type="checkbox" id="updates" name="updates" value="yes">
+                Send me club news and review announcements
+              </label>
+              <div class="span-2">
+                <button type="submit" class="button">Send my request</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">PixelVault Archive</p>
+        <p>An independent club dedicated to preserving the history, design, and community of indie and retro video games.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">Club nights</h2>
+        <p>Members meet online on the first Saturday of every month for shared play sessions and preservation talks.</p>
+      </div>
+    </div>
+    <p class="container copyright">&copy; <span data-year>2026</span> PixelVault Archive. Game titles and trademarks belong to their respective owners.</p>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/request.js"></script>
+</body>
+</html>

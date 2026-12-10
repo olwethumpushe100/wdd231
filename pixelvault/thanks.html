@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Received | PixelVault Archive</title>
+  <meta name="description" content="Thank you for sending a game review request to PixelVault Archive. Review the details you submitted and see what happens next.">
+  <meta name="author" content="PixelVault Archive Team">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Request Received | PixelVault Archive">
+  <meta property="og:description" content="Your game review request and club signup details, plus what to expect next from PixelVault Archive.">
+  <meta property="og:image" content="images/og-image.svg">
+  <meta property="og:url" content="thanks.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">Pixel<span>Vault</span> Archive</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-label="Request confirmation">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Request received</p>
+          <h1 id="thanks-heading">Thank you!</h1>
+          <p id="thanks-intro" class="lead">Your game review request and club signup have been received.</p>
+          <h2>What happens next</h2>
+          <ol class="steps">
+            <li>A club member checks whether your suggested game is already in the vault.</li>
+            <li>Requests that many members share are scheduled for a full review.</li>
+            <li>If you asked for updates, you will hear about new catalog entries and club nights.</li>
+          </ol>
+          <div class="button-row">
+            <a class="button" href="games.html">Explore the catalog</a>
+            <a class="button button-outline" href="index.html">Return home</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Your submission</h2>
+          <p id="entries-message">Loading your submission details…</p>
+          <dl id="entries" class="entries"></dl>
+          <noscript><p>Your submitted details are shown with JavaScript. Please enable it and reload this page.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">PixelVault Archive</p>
+        <p>An independent club dedicated to preserving the history, design, and community of indie and retro video games.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Game Catalog</a></li>
+          <li><a href="request.html">Request a Review</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">Club nights</h2>
+        <p>Members meet online on the first Saturday of every month for shared play sessions and preservation talks.</p>
+      </div>
+    </div>
+    <p class="container copyright">&copy; <span data-year>2026</span> PixelVault Archive. Game titles and trademarks belong to their respective owners.</p>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/thanks.js"></script>
+</body>
+</html>
