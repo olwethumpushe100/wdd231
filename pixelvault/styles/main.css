@@ -2,7 +2,7 @@
    Responsive rules live in responsive.css.
    Colors are hex only. Contrast (WCAG AA) was checked for every text and
    background pair: text on bg 17:1, muted on surface 9:1, accent on bg 13:1,
-   link on surface 10:1, pink on surface 9:1, on-accent on accent 12:1. */
+   link on surface 10:1, alert on surface 9:1, on-accent on accent 12:1. */
 
 :root {
   --bg: #0f0b1e;
@@ -15,7 +15,7 @@
   --accent: #ffd166;
   --on-accent: #1a1530;
   --link: #8fd3ff;
-  --pink: #ff9bbd;
+  --alert: #ff9bbd;
   --clear: #00000000;
   --radius: 12px;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -96,7 +96,6 @@ p {
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
-  white-space: nowrap;
 }
 
 .skip-link {
@@ -162,8 +161,8 @@ p {
 }
 
 .button-outline[aria-pressed="true"] {
-  background: var(--pink);
-  border-color: var(--pink);
+  background: var(--alert);
+  border-color: var(--alert);
   color: var(--on-accent);
 }
 
@@ -210,6 +209,14 @@ p {
   gap: 0.65rem;
   color: var(--text);
   text-decoration: none;
+}
+
+.brand::before {
+  content: "";
+  flex: none;
+  width: 40px;
+  height: 40px;
+  background: url("../images/logo.svg") center / contain no-repeat;
 }
 
 .brand-text span {
@@ -477,7 +484,7 @@ p {
 }
 
 .error-message {
-  border-color: var(--pink);
+  border-color: var(--alert);
 }
 
 .empty-state {
@@ -711,7 +718,7 @@ input[type="radio"] {
 }
 
 [aria-invalid="true"] {
-  border-color: var(--pink);
+  border-color: var(--alert);
 }
 
 .check {
@@ -741,7 +748,7 @@ input[type="radio"] {
 
 .field-error {
   margin: 0;
-  color: var(--pink);
+  color: var(--alert);
   font-weight: 600;
 }
 
@@ -749,7 +756,7 @@ input[type="radio"] {
   margin: 0;
   padding: 0.75rem 1rem;
   background: var(--surface-2);
-  border-left: 4px solid var(--pink);
+  border-left: 4px solid var(--alert);
   font-weight: 600;
 }
 
@@ -775,7 +782,6 @@ input[type="radio"] {
 .entries dd {
   margin: 0;
   overflow-wrap: anywhere;
-  white-space: pre-line;
 }
 
 .source-list {
