@@ -5,21 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Attributions and Sources | PixelVault Archive</title>
   <meta name="description" content="Sources for PixelVault Archive game metadata, preservation statistics, and original SVG artwork, with links to where each game can be researched further.">
-  <meta name="author" content="PixelVault Archive Team">
+  <meta name="author" content="Olwethu Mpushe">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Attributions and Sources | PixelVault Archive">
   <meta property="og:description" content="Where PixelVault Archive game metadata and preservation facts come from, and how the site artwork was made.">
-  <meta property="og:image" content="images/og-image.svg">
-  <meta property="og:url" content="attributions.html">
+  <meta property="og:image" content="https://olwethumpushe100.github.io/wdd231/pixelvault/images/og-image.svg">
+  <meta property="og:url" content="https://olwethumpushe100.github.io/wdd231/pixelvault/attributions.html">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+  <script type="module" src="scripts/main.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="images/logo.svg" alt="" width="40" height="40">
+        <img src="images/logo.svg" alt="PixelVault Archive logo" width="40" height="40">
         <span class="brand-text">Pixel<span>Vault</span> Archive</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
@@ -78,6 +83,9 @@
           <h2>Artwork and visuals</h2>
           <p>Every image on this site is original SVG artwork made for PixelVault Archive: the logo, favicon, hero illustration, and social preview. The game covers are generated pixel patterns created by our own script from each game's title and colors. They are not official box art, and no third-party images are used.</p>
 
+          <h2>Typography</h2>
+          <p>Headings use Space Grotesk and body text uses Inter, both loaded from <a href="https://fonts.google.com/">Google Fonts</a> and licensed under the SIL Open Font License 1.1.</p>
+
           <h2>Licensing and trademarks</h2>
           <p>Wikipedia text is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 license</a>. We link to articles rather than copying them. All game names and trademarks belong to their respective owners, and PixelVault Archive is not affiliated with any of them.</p>
         </div>
@@ -107,7 +115,5 @@
     </div>
     <p class="container copyright">&copy; <span data-year>2026</span> PixelVault Archive. Game titles and trademarks belong to their respective owners.</p>
   </footer>
-
-  <script type="module" src="scripts/main.js"></script>
 </body>
 </html>
